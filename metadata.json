@@ -1,0 +1,6 @@
+{
+  "name": "Iron Vault",
+  "description": "A first-person 3D loot-and-shoot dungeon crawler built with Babylon.js featuring physics interactions, procedurally generated sectors, inventory management, and Vampire Survivors-style skill upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
